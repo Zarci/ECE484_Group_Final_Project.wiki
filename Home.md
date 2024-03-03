@@ -63,3 +63,5 @@ The LCD will display the player's score, which will be affected by the following
 
 * Hit any object (player) on the field: score is subtracted & amount is dependent on state of game
 * Score a goal
+
+
