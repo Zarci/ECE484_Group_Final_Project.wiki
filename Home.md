@@ -14,6 +14,27 @@ Below are the individual components of the project, which are divided amongst th
 
 ---
 
+### Theme
+
+* The play area will be painted green (like grass) and a goalie box & penalty box will be denoted with white paint marker lines
+* The flippers will be redesigned as "cleats" and 3D printed for strength
+
+### Flippers
+
+The flippers will be driven by servo motors and triggered by push button potentiometers on the side of the pinball machine. Ensuring that the servo motors can withstand enough torque to launch the balls will be challenging.
+
+### Plunger
+
+The plunger will be purely mechanical and spring loaded with rubber bands.
+
+---
+
+### Moving Defenders / Goalie
+
+For the jackpot, the player is expected to score a goal at the back of the machine while having to dodge other stationary players and a moving "goalie" that is inside the goal. The ball will be then returned to the ball return and they will begin their free game as per the rules of the jackpot. This aspect of the build will have two key components: the hardware side and the software side. The hardware component will include the actuators that will move the goalie back and forth, the ball return from the goal, the "players" blocking the goal, and all related sensors that will indicate when the ball has hit or entered a given area. The software side will include the movement of the goalie and getting the sensors to communicate to the master microprocessor for score keeping, jackpot, and audio cues based on where the ball hits/goes.
+
+---
+
 ### Audio
 
 Throughout the game, several different sounds will be outputted to the user. For example, when the player initially launches the ball, they will hear the crowd roaring. As the game goes on, crowd cheers will be heard. I will accomplish this by reading audio files from a prepared micro-SD card attached to an Arduino with a micro-SD adaptor. Audio will be outputted through speakers located in the corners of the play field.
@@ -21,6 +42,8 @@ Throughout the game, several different sounds will be outputted to the user. For
 ### On-Field Systems
 
 In addition to audio, I will be responsible for the design of on-field systems, including their functionality as well as their communication with the overarching game system. The play field will be populated with several pop-up players. As goals are scored, more and more defenders will be raised onto the playing field using servo motors. A pop-up referee will also be introduced onto the play field at a certain number of goals. Hitting either of these will send signals to the LED system, resulting in unique flashing lights around the field. Hitting the referee with a ball will result in the reversal of the player's flipper controls. This will be accomplished using two thinly separated pieces of copper tape. When struck with a metal ball, a path of conductivity will be created, allowing a signal to be sent to the main system.
+
+---
 
 ### LED Strip
 
@@ -40,20 +63,3 @@ The LCD will display the player's score, which will be affected by the following
 
 * Hit any object (player) on the field: score is subtracted & amount is dependent on state of game
 * Score a goal
-
-### Theme
-
-* The play area will be painted green (like grass) and a goalie box & penalty box will be denoted with white paint marker lines
-* The flippers will be redesigned as "cleats" and 3D printed for strength
-
-### Moving Defenders / Goalie
-
-For the jackpot, the player is expected to score a goal at the back of the machine while having to dodge other stationary players and a moving "goalie" that is inside the goal. The ball will be then returned to the ball return and they will begin their free game as per the rules of the jackpot. This aspect of the build will have two key components: the hardware side and the software side. The hardware component will include the actuators that will move the goalie back and forth, the ball return from the goal, the "players" blocking the goal, and all related sensors that will indicate when the ball has hit or entered a given area. The software side will include the movement of the goalie and getting the sensors to communicate to the master microprocessor for score keeping, jackpot, and audio cues based on where the ball hits/goes.
-
-### Flippers
-
-The flippers will be driven by servo motors and triggered by push button potentiometers on the side of the pinball machine. Ensuring that the servo motors can withstand enough torque to launch the balls will be challenging.
-
-### Plunger
-
-The plunger will be purely mechanical and spring loaded with rubber bands.
