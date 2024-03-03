@@ -6,9 +6,13 @@
 
 We will be implementing a version of pinball using a cardboard frame. Specifically, the theme of our game will be based on the Celtic Football Club.
 
+---
+
 ### Components
 
 Below are the individual components of the project, which are divided amongst the group.
+
+---
 
 ### Audio
 
