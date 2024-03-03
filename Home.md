@@ -4,7 +4,7 @@
 
 ### Introduction
 
-We will be implementing a version of pinball using a cardboard frame. Specifically, the theme of our game will be based on the Celtic Football Club.
+We will be implementing a version of pinball using a cardboard frame. Specifically, the theme of our game will be based on the Celtic Football Club. The objective of our game is to use the "flippers" and hit the ball into the goal to score points. There will be obstacles on the field that obstructs the path of the soccer ball (marble) causing a loss in points.
 
 ---
 
