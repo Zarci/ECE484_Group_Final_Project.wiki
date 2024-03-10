@@ -47,6 +47,11 @@ Throughout the game, several different sounds will be outputted to the user. For
 
 On-field systems are part of the primary user experience. The play field will be populated with several pop-up players. As goals are scored, more and more defenders will be raised onto the playing field using servo motors. A pop-up referee will also be introduced onto the play field at a certain number of goals. Hitting either of these will send signals to the LED system, resulting in unique flashing lights around the field. Hitting the referee with a ball will result in the reversal of the player's flipper controls. This will be accomplished using two thinly separated pieces of copper tape. When struck with a metal ball, a path of conductivity will be created, allowing a signal to be sent to the main system.
 
+#### Goalie & Defenders Flip up art.
+
+![](https://github.com/Zarci/ECE484_Group_Final_Project/blob/main/img/flipup.png)
+
+
 ---
 
 ### LED Strip
