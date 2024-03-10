@@ -64,4 +64,9 @@ The LCD will display the player's score, which will be affected by the following
 * Hit any object (player) on the field: score is subtracted & amount is dependent on state of game
 * Score a goal
 
+## Timeline
 
+Our project timeline is modeled below in a Gannt chart.
+
+![image](https://github.com/Zarci/ECE484_Group_Final_Project/assets/118037135/018ea89d-c3fd-4fc6-829b-d6140a31cb37)
+![image](https://github.com/Zarci/ECE484_Group_Final_Project/assets/118037135/4a6080b7-5653-4423-8e49-9d5bfb619b0a)
