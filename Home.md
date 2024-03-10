@@ -14,6 +14,10 @@ Below are the individual components of the project, which are divided amongst th
 
 ---
 
+### Concept Art
+![](https://github.com/Zarci/ECE484_Group_Final_Project/blob/main/img/pinball%20v2.png)
+---
+
 ### Theme
 
 * The play area will be painted green (like grass) and a goalie box & penalty box will be denoted with white paint marker lines
