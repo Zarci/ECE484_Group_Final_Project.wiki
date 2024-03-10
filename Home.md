@@ -49,7 +49,7 @@ On-field systems are part of the primary user experience. The play field will be
 
 #### Goalie & Defenders Flip up art.
 
-![](https://github.com/Zarci/ECE484_Group_Final_Project/blob/main/img/flipup.png)
+![](https://github.com/Zarci/ECE484_Group_Final_Project/blob/main/img/flipup_graphic.png)
 
 
 ---
