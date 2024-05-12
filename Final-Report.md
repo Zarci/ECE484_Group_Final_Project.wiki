@@ -62,3 +62,25 @@ The DF Mini was attached to a 3 watt speaker via **SPK_1** and **SPK_2** and pow
 </p>
 
 ---
+
+### Video Demonstration
+
+A short video demonstrating the aforementioned features can be found [here](https://www.youtube.com/shorts/AGOSfGL_rGc)
+
+---
+
+### Appendix
+
+#### Detailed Underside View
+
+<p align="center">
+<img src="https://github.com/ChrisLalloMiami/ECE484-Final-Individual-Project/assets/118037135/9d094523-cb6b-4928-8444-dfea3a7c7979"
+</p>
+
+---
+
+### References
+
+* [DF Player Mini Documentation](https://wiki.dfrobot.com/DFPlayer_Mini_SKU_DFR0299)
+* [AccelStepper Documentation](https://www.airspayce.com/mikem/arduino/AccelStepper/)
+* [I2C LCD Library](https://github.com/johnrickman/LiquidCrystal_I2C)
