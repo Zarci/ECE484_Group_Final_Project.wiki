@@ -1,1 +1,1 @@
-# ECE484 Final Individual Project
+# ECE484 Final Project
