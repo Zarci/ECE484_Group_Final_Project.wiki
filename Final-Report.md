@@ -6,6 +6,13 @@
 
 Our group implemented a version of pinball using a cardboard frame. The theme of this game was centered around the Celtic Football Club. Given a soccer theme, the player's goal is to launch the soccer ball (a metal ball) into the goal, avoiding defenders and the goalie on the play field. Hitting these obstructions results in a loss of points, while scoring goals awards them.
 
+Below are images of the entire pinball game (left), as well as the underside of the play field (right). For a picture highlighting the relevant components of the design, see the [appendix](https://github.com/ChrisLalloMiami/ECE484-Final-Individual-Project/wiki#detailed-underside-view).
+
+<p align="center">
+<img src="https://github.com/ChrisLalloMiami/ECE484-Final-Individual-Project/assets/118037135/810a6765-e1dd-4360-a01b-92ed8cbd95cb" height=35% width=35%>
+<img src="https://github.com/ChrisLalloMiami/ECE484-Final-Individual-Project/assets/118037135/a4c4c02a-a182-45f3-bc2d-9cc220de8f5c" height=35% width=35%>
+</p>
+
 ---
 
 ### Play Field Overhaul
