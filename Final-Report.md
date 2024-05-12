@@ -49,3 +49,16 @@ Hit detection was used on the play field to trigger events (audio, pop-ups, etc.
 </p>
 
 ---
+
+### Audio
+
+Throughout the game, several different sounds are played. When the user launches the ball into the goal, an announcer screams "GOAL!" When the ball strikes either the goalie or the defenders, the crowd makes a disappointed sound. Finally, when no game events are being fired, several different chants and songs from Celtics football games are played. This is achieved using a **DF Player Mini Audio Codec**, which reads MP3 files from a MicroSD card.
+
+The DF Mini was attached to a 3 watt speaker via **SPK_1** and **SPK_2** and powered by 5 volts through **VCC**. It was then controlled serially through the **RX** and **TX** pins, which simply route to digital outputs on the Arduino Mega. Below is a pin layout (left) and an image (right) of this device.
+
+<p align="center">
+<img src="https://github.com/ChrisLalloMiami/ECE484-Final-Individual-Project/assets/118037135/55139263-4036-47da-8a21-a0a613508aee">
+<img src="https://github.com/ChrisLalloMiami/ECE484-Final-Individual-Project/assets/118037135/0ace3462-5a09-4dc8-984e-dceca84a0064">
+</p>
+
+---
