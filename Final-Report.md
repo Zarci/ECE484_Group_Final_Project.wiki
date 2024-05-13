@@ -68,6 +68,10 @@ The DF Mini was attached to a 3 watt speaker via **SPK_1** and **SPK_2** and pow
 <img src="https://github.com/ChrisLalloMiami/ECE484-Final-Individual-Project/assets/118037135/0ace3462-5a09-4dc8-984e-dceca84a0064">
 </p>
 
+### Ball Return
+
+When a ball falls behind the flippers, the player will press a button to return it back into the launcher. This is done using a 5 volt solenoid connected to a 5V pin and a digital pin for sending signals, a button to initiate the solenoid, and PVC piping the route the ball back to a slot above the ball launcher. Below is a pin layout of the solenoid (left) and a Fusion 360 CAD schematic of the piping system (right).
+
 ---
 
 ### Video Demonstration
