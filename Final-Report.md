@@ -55,7 +55,7 @@ Hit detection was used on the play field to trigger events (audio, pop-ups, etc.
 <img src="https://github.com/ChrisLalloMiami/ECE484-Final-Individual-Project/assets/118037135/bc27814a-adad-4761-a211-2fe9530344fa">
 </p>
 
-### Ball Return
+#### Ball Return
 
 When a ball falls behind the flippers, the player will press a button to return it back into the launcher. This is done using a 5 volt solenoid connected to a 5V pin and a digital pin for sending signals, a button to initiate the solenoid, and PVC piping the route the ball back to a slot above the ball launcher. Below is a pin layout of the solenoid (left) and a Fusion 360 CAD schematic of the piping system (right).
 
