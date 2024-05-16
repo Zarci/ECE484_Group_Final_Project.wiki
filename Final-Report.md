@@ -63,7 +63,7 @@ When a ball falls behind the flippers, the player will press a button to return 
 
 <p align="center">
 <img src="https://core-electronics.com.au/media/wysiwyg/tutorials/aidan/Solenoid-Fritz-2.png" height=50% width=35%>
-<img src="https://github.com/Copelama/Pinball-Project/blob/main/FinalProjectAssets/Screenshot%202024-05-16%20015659.png" height=35% width=35%>
+<img src="https://github.com/Copelama/Pinball-Project/blob/main/FinalProjectAssets/PipingSystem.png" height=35% width=35%>
 </p>
 
 ---
