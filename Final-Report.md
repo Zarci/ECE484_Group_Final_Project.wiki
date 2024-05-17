@@ -25,7 +25,7 @@ Before describing how those are designed to work, we decided to move away from a
 
 ![image](https://github.com/Zarci/ECE484_Individual_Pinball_Piece/assets/26750211/0e1fc9c7-0ef4-4286-81b3-3e80c5c52f6a)
 
-From here, We started planning where everything would be placed on the field. This would include the goalie, defenders, and goal. We then considered the 
+From here, we started planning where everything would be placed on the field. This would include the goalie, defenders, and goal. We then considered the 
 appropriate distances from the goal to which they should be placed so the difficulty was balanced. Going to the Laser-cuter, we cut out slots for our people to pop out of. Below is an image before we painted and installed everything, ensuring everything fit.
 
 ![laser-cut](https://github.com/Zarci/ECE484_Individual_Pinball_Piece/assets/26750211/a0854ee6-3f83-4862-9ad1-caaf72695972)
