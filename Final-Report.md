@@ -17,10 +17,44 @@ Below are images of the entire pinball game (left) and the underside of the play
 
 ### Play Field Overhaul
 
--- BLAKE --
-If you have them, you could include original sketches / mock-ups and an image of the field after you laser-cut it.
+## On-Field Systems / Play Area
 
----
+Our idea for the play area was to build a 'pop-up' reciprocating mechanism that would act as our goalie and defender. Below is a simple MS Paint mockup of what this should look like.
+
+![flipup_graphic](https://github.com/Zarci/ECE484_Individual_Pinball_Piece/assets/26750211/6c0e9445-be05-4c46-8104-b0aefdbc5226)
+
+Before describing how those are designed to work, we decided to move away from a cardboard play area and laser-cut a stronger one out of maple plywood. To do this, a DXF with the exact dimensions of the original cardboard play area is needed. You can find this file [here](https://github.com/Zarci/ECE484_Individual_Pinball_Piece/blob/main/Design%20Files/pinball_playarea.dxf).
+
+![image](https://github.com/Zarci/ECE484_Individual_Pinball_Piece/assets/26750211/0e1fc9c7-0ef4-4286-81b3-3e80c5c52f6a)
+
+From here, We started planning where everything would be placed on the field. This would include the goalie, defenders, and goal. We then considered the 
+appropriate distances from the goal to which they should be placed so the difficulty was balanced. Going to the Laser-cuter, we cut out slots for our people to pop out of. Below is an image before we painted and installed everything, ensuring everything fit.
+
+![laser-cut](https://github.com/Zarci/ECE484_Individual_Pinball_Piece/assets/26750211/a0854ee6-3f83-4862-9ad1-caaf72695972)
+
+The belt/track system would reciprocate the player's gantry along a predetermined path. This system needed a case that could be attached to the underside of the playfield. This was designed in AutoCAD to be 3D printed. This system had a synchronous timing belt wrapped around two timing pulleys, one attached to a stepper motor so that we could have precise control over the defender's movements.
+
+![belt plate_annotated](https://github.com/Zarci/ECE484_Individual_Pinball_Piece/assets/26750211/c4afc376-08eb-4443-9cf2-3f6d82795d15)
+
+Attached to the belt is a bracket that holds a servo. When rotated 90 degrees, the servo moves a flagpole-shaped piece of wood through the cutout slot and onto the play area. In the image below, notice how this bracket has a linear slot for the guide rail, so the "player" only moves in a straight line, preventing binding on the slot cut out of the play area.
+
+![servomount v2](https://github.com/Zarci/ECE484_Individual_Pinball_Piece/assets/26750211/a71bf64b-e4d2-4d00-8919-b2d8d15dd236)
+
+Guide Rail
+
+![guiderail v2](https://github.com/Zarci/ECE484_Individual_Pinball_Piece/assets/26750211/049fdbbf-31d0-467a-b381-69dc49212d27)
+
+Guide Bracket - Prevents the servo from twisting and falling when the Field is flipped over.
+
+![guideBracket v3](https://github.com/Zarci/ECE484_Individual_Pinball_Piece/assets/26750211/7f6cba59-5b7a-4710-a475-21e6eb859afe)
+
+Because the belts needed to be taught, contributing to the servo gantry tracking straight like previously mentioned. A spring was used on the belt to help do this, but the first version of this design for the Belt Track system kept bending. 3D printing became too malleable and unreliable after many uses. Below is an image of the first iteration of the design. Adding a wall that opposed these forces at 90 degrees to help prevent it from bending while also acting as a mounting point.
+
+![beltPlate1 v2](https://github.com/Zarci/ECE484_Individual_Pinball_Piece/assets/26750211/c69fa5d9-a4cd-41e0-b8d9-f7f1b57dbcab)
+
+When testing this system, It was found that the belt's stepper motor would slowly lose its positioning over time. This wouldn't work for our design because we didn't want to run into a situation where the "player(s)" would run into the limits of the cutout slot and bind up the stepper motor. We solved this by adding a limit switch to one of the sides of the slot; this way, we could detect when the servo ran into it (pressing it like a button), setting that position as zero. Then, since the distance to the other side (delta) was always the same, that delta could become a hard-coded value (in steps).
+
+![b2](https://github.com/Zarci/ECE484_Individual_Pinball_Piece/assets/26750211/5b1ab199-73df-44bd-a77a-e1b849bee0ea)
 
 ### On-Field Systems
 
