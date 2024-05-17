@@ -15,9 +15,7 @@ Below are images of the entire pinball game (left) and the underside of the play
 
 ---
 
-### Play Field Overhaul
-
-## On-Field Systems / Play Area
+### On-Field Systems / Play Area
 
 Our idea for the play area was to build a 'pop-up' reciprocating mechanism that would act as our goalie and defender. Below is a simple MS Paint mockup of what this should look like.
 
